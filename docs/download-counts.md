@@ -17,7 +17,7 @@ during the summer, because the US observes daylight savings but UTC is fixed.
 
 Gets the total downloads for a given period, for all packages or a specific package.
 
-<code>GET https://api.npmjs.org/downloads/point/{period}[/{package}]</code>
+<code>GET https://api.npmjs.org/downloads/point/{period}/{package}</code>
 
 ### Examples
 
@@ -74,7 +74,7 @@ If you have not specified a package, that key will not be present. The start and
 
 Gets the downloads per day for a given period, for all packages or a specific package.
 
-<code>GET https://api.npmjs.org/downloads/range/{period}[/{package}]</code>
+<code>GET https://api.npmjs.org/downloads/range/{period}/{package}</code>
 
 ### Examples
 
